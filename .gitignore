@@ -1,0 +1,15 @@
+.idea/
+*.iml
+
+# 本地中间件数据和 Go 编译产物
+/mysql/
+/minio/data/
+/server/data/
+/server/.local-env.ps1
+# 写入本地模型配置时的临时文件可能包含密钥
+/server/.local-env-*.tmp
+/server/server
+/server/server.exe
+/client/node_modules/
+/client/dist/
+ 
